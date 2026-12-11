@@ -452,3 +452,7 @@ html:has(.tour-nav:not([hidden])) { scroll-padding-block: 4.5rem 6.5rem; }
 .credit-box h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
 .credit-box p { margin: 0; }
 .site-footer .credit-line { font-weight: 700; }
+
+/* What the site is, under the wordmark */
+.wordmark { display: inline-flex; flex-direction: column; line-height: 1.2; }
+.wordmark .wm-tag { font-size: .72rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); margin-top: .2rem; }

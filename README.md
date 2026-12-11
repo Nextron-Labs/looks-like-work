@@ -95,7 +95,7 @@ English is the source. A translation in `content/translations/<lang>/` holds onl
 
 | English | Translation | What it holds |
 |---|---|---|
-| `content/site.yaml` | `site.yaml` | Start page, rule, decisions, tour, reporting, handout text |
+| `content/site.yaml` | `site.yaml` | Name, tagline, start page, rule, decisions, tour, reporting, handout text |
 | `content/ui.yaml` | `ui.yaml` | Buttons, headings and labels of the site, handout and clips |
 | `content/examples/NN-id.md` | `examples/NN-id.md` | Each example's text and research notes |
 | `content/about.md`, `content/email.md` | `about.md`, `email.md` | About page, announcement email |

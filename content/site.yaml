@@ -9,6 +9,8 @@ title: Looks Like Work
 # The wordmark in the header, on the handout and in the clips. ==Marked==
 # words get the highlighter.
 brand: Looks like ==work==
+# Under the wordmark in the header: says at a glance what the site is.
+tagline: Phishing awareness guide
 subtitle: A field guide to modern phishing
 edition: 2027 edition
 edition_note: Published in December 2026 as a heads-up before Christmas, for use throughout 2027.

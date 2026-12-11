@@ -84,7 +84,7 @@ ${head({ lang, title: fullTitle, description: description || site.description, b
 <a class="skip-link" href="#main">${esc(ui.nav.skip)}</a>
 ${header ? `<header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="${root}index.html">${highlight(site.brand)}</a>
+    <a class="wordmark" href="${root}index.html"><span class="wm-name">${highlight(site.brand)}</span>${site.tagline ? `<span class="wm-tag">${esc(site.tagline)}</span>` : ''}</a>
     <nav class="site-nav" aria-label="${esc(ui.nav.main)}"><ul>${nav}</ul></nav>
     ${langSwitch(L, rel, base)}
   </div>
