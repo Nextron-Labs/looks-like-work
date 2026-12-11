@@ -1,0 +1,45 @@
+# Looks Like Work: settings for your organization
+#
+# This is the only file most organizations need to change.
+# Fill in what you have and leave the rest empty (""). Until a reporting
+# contact is set, the kit tells employees to reach IT or security through
+# the company directory.
+#
+# After editing, rebuild:
+#   npm run handout   (PDFs and PNGs carry the contact details)
+#   npm run build     (website)
+
+# Your organization's name as employees know it, for example "Acme".
+# Leave empty to use "your organization".
+organization: ""
+
+# Where employees report something suspicious, and where they go if they
+# already clicked, approved, installed or paid. Every field is optional.
+report:
+  # Team name, for example "IT Security" or "Service Desk".
+  team: ""
+  # Mailbox for reports, for example "security@acme.example".
+  email: ""
+  # Phone number for urgent cases (approved access, installed something,
+  # sent money). Ideally staffed outside office hours.
+  phone: ""
+  # A chat channel, for example "Teams: IT Security Help".
+  chat: ""
+  # An intranet page with your reporting process.
+  url: ""
+  # How to report an email from the mail client, for example
+  # "Use the Report button in Outlook".
+  button: ""
+
+# Where the website is published, for example
+# "https://security.acme.example/looks-like-work/".
+# Printed on the handout as plain text (deliberately no QR code).
+# Leave empty and the handout will say to ask IT for the link.
+tour_url: ""
+
+# Languages to build: en (English), de (Deutsch), fr (Français), es (Español).
+# The site's start page sends visitors to the one their browser asks for;
+# when it asks for none of them, they get the first one in this list (or
+# default_language, if set). Remove a language here to leave it out.
+languages: [en, de, fr, es]
+default_language: ""

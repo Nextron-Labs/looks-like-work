@@ -1,0 +1,219 @@
+# Texte de l’interface : boutons, titres et libellés du site, de la fiche mémo
+# et des clips (traduction française de content/ui.yaml). Gardez les {placeholders}.
+
+language:
+  label: Langue
+  choose: Choisissez votre langue
+  other: Ce guide dans d’autres langues
+
+nav:
+  tour: Parcours
+  examples: Exemples
+  handout: Fiche mémo
+  report: Signaler
+  about: À propos
+  skip: Aller au contenu
+  main: Principal
+
+footer:
+  reconstructions: >-
+    Chaque écran présenté ici est une reconstitution originale, et non une
+    capture d’écran d’une vraie attaque. Les noms, adresses et codes sont
+    inventés et sans effet. Les noms d’entreprises et de produits ne servent
+    qu’à décrire ce que voient les employés ; ce guide n’est pas affilié à ces
+    entreprises.
+  privacy: Ce site fonctionne sans connexion et n’utilise ni cookies, ni outils de mesure d’audience, ni requêtes vers des tiers.
+  about_link: À propos de ce guide et de ses sources
+  credit: "Créé par {author}. Un projet {org}."
+
+contact:
+  team_default: l’informatique ou la sécurité
+  label_button: Application de messagerie
+  label_email: E-mail
+  label_phone: Téléphone
+  label_chat: Messagerie instantanée
+  label_url: Intranet
+  short_fallback: l’informatique ou la sécurité, via l’annuaire de l’entreprise
+  phrase_fallback: l’informatique ou la sécurité (coordonnées dans l’annuaire de l’entreprise)
+  urgent_phone: appelez {team} au {phone}
+  urgent_configured: contactez {team} sans attendre
+  urgent_fallback: appelez sans attendre l’informatique ou la sécurité (coordonnées dans l’annuaire de l’entreprise)
+  with_detail: "{team} ({detail})"
+  org_fallback: votre organisation
+  Org_fallback: Votre organisation
+  tour_url_fallback: demandez le lien à l’informatique ou à la sécurité
+  directory: >-
+    Contactez **l’informatique ou la sécurité via l’annuaire de l’entreprise**.
+    Cherchez vous-même leurs coordonnées au lieu d’utiliser celles du message
+    que vous signalez.
+
+tags:
+  decision: "Décision :"
+  arrives_by: "Arrive par :"
+  aimed_at: "Vise surtout :"
+  channels: Canaux
+  roles: Publics
+
+figure:
+  screen: Écran {n}
+  notice_on: À remarquer sur l’écran {n}
+  notice: À remarquer
+  reconstruction: Reconstitution
+  default_caption: Reconstitution originale pour la formation. Les noms, adresses et codes sont inventés.
+
+clip:
+  heading: "À regarder : moins d’une minute, sans le son"
+  heading_tour: Regardez le clip (muet, sous-titré)
+  label: Clip explicatif
+  no_video: Votre navigateur ne peut pas lire ce clip. La version texte ci-dessous en reprend tout le contenu.
+  description: Clip muet, sous-titres intégrés à l’image. Une version texte suit.
+  missing: Le clip de cet exemple n’a pas encore été généré. La version texte ci-dessous en reprend le contenu.
+  transcript: Version texte de ce clip
+  title_card: Carton d’ouverture.
+  on_screen: "À l’écran :"
+  do_instead: "Faites plutôt ceci :"
+  closing_card: Carton de fin.
+  kicker: Étape {n} · {group}
+
+sources:
+  published: "Publication : {date}"
+  updated: "mise à jour : {date}"
+  no_date: Date de publication non indiquée
+
+home:
+  start_tour: Commencer le parcours de {minutes} minutes
+  browse: Parcourir les exemples
+  download_pdf: Télécharger la fiche mémo (PDF)
+  groups_title: Quatre décisions, {n} exemples
+  groups_link: Parcourir et filtrer tous les exemples
+  decisions_label: Les quatre décisions
+  handout_title: À garder sous la main
+  handout_text: >-
+    Une fiche mémo d’une page avec six des exemples les plus utiles, où
+    signaler, et que faire si quelqu’un a déjà agi. Imprimez-la, affichez-la
+    ou collez-la dans un e-mail.
+  handout_alt: Aperçu de la fiche mémo d’une page
+  handout_button: Obtenir la fiche mémo
+  handout_and_report: Fiche mémo et signalement
+  acted_link: Que leur dire si vous avez déjà agi
+
+examples:
+  title: Exemples
+  lead: >-
+    Chaque exemple part de ce qui arrive sur votre écran, nomme précisément la
+    demande et se termine par ce qu’il faut faire à la place. Les exemples sont
+    regroupés selon la décision à prendre, car la même demande peut arriver par
+    e-mail, messagerie, téléphone ou QR code.
+  filter_channel: Arrive par
+  all_channels: Tous les canaux
+  filter_role: Vise
+  all_roles: Tous les publics
+  showing_all: Les {total} exemples sont affichés.
+  showing_some: "{shown} exemples affichés sur {total}."
+  showing_some_everyone: "{shown} exemples affichés sur {total}, y compris ceux qui visent tout le monde."
+  number: N° {n}
+  in_tour: Dans le parcours
+
+example:
+  situation: La situation
+  convincing: Pourquoi c’est convaincant
+  request: Ce qu’on vous demande
+  impact: Ce qui pourrait arriver
+  do_instead: Faites plutôt ceci
+  acted: Si c’est déjà fait
+  report_to: Signalez-le à {report}.
+  what_to_tell: Que leur dire
+  notes: Notes de recherche
+  sources: Sources
+  reviewed: Exemple revu le {date}.
+  in_tour: Fait partie du {link}.
+  tour_link: parcours de 10 minutes
+  more: Plus d’exemples
+
+tour:
+  start: Commencer
+  stops: "{n} étapes, environ une minute chacune."
+  safe_note: Rien ici ne vous demande de mot de passe, de code ni de téléchargement. Chaque écran est un dessin.
+  no_js: JavaScript est désactivé, donc toutes les étapes s’affichent sur une seule page. Ouvrez « Voir ce qui se passe » sous chaque question une fois votre choix fait.
+  stop_of: Étape {n} sur {total}
+  what_you_see: Ce que vous voyez
+  question: Que faites-vous ?
+  hint: Choisissez une réponse pour voir ce qui se passe.
+  hint_nojs: Choisissez une réponse, puis ouvrez « Voir ce qui se passe » ci-dessous.
+  see: Voir ce qui se passe
+  outcomes: Ce que donne chaque choix
+  asked: Ce qu’on vous demandait
+  impact: Ce qui pourrait arriver
+  do_instead: Faites plutôt ceci
+  full_entry: Lire l’exemple complet du guide
+  full_entry_after: avec les sources et les notes de recherche.
+  recap: Récapitulatif
+  recap_label: Récapitulatif et signalement
+  last_stop: Dernière étape
+  get_handout: Obtenir la fiche mémo d’une page
+  browse_all: Parcourir les {n} exemples
+  again: Recommencer
+  back: Précédent
+  next: Suivant
+  begin: Lancer le parcours
+  nav: Parcours
+  keys: [A, B, C, D, E]
+
+handout_page:
+  title: La fiche mémo d’une page
+  download: Télécharger
+  pdf: Fiche mémo imprimable (PDF, A4)
+  pdf_meta: Une page · {size} · s’imprime en couleur ou en noir et blanc
+  email_png: Image pour le corps d’un e-mail (PNG)
+  email_png_meta: Une colonne, 1 280 px de large · {size}
+  a4_png: Fiche mémo A4 en image (PNG)
+  a4_png_meta: Pour les pages intranet et les messageries · {size}
+  missing: La fiche mémo n’a pas encore été générée. Lancez `npm run handout`.
+  stale: "**Note pour les rédacteurs :** le contenu ou les réglages ont changé depuis la génération de ces fichiers. Lancez `npm run handout`, puis reconstruisez le site."
+  by_email: L’envoyer par e-mail
+  by_email_text: >-
+    Collez le PNG dans le corps de l’e-mail et ajoutez le texte alternatif
+    « {alt} ». Beaucoup de logiciels de messagerie bloquent les images tant que
+    le lecteur ne les a pas autorisées. Reprenez donc aussi la phrase clé dans
+    le texte de l’e-mail : *{rule}*
+  alt: "On dirait du travail : six demandes courantes à vérifier"
+  image_alt: La fiche mémo. Son texte est repris sur cette page.
+  says: Ce que dit la fiche mémo
+  you_see: "Vous voyez :"
+  the_request: "La demande :"
+  do_this: "Faites ceci :"
+  other_languages: "Dans d’autres langues :"
+
+report_page:
+  title: Signaler
+  by_situation: "Si vous avez déjà agi : selon la situation"
+
+about_page:
+  credit_heading: "Qui est derrière ce guide"
+  credit_text: "« {title} » a été créé par {author} ({handle} sur X, anciennement Twitter) : le guide, le parcours, la fiche mémo et ce site. C’est un projet {org}, que toute organisation peut utiliser et adapter librement sous licence MIT. Corrections et idées sont les bienvenues sur {repo}."
+  all_sources: Toutes les sources, exemple par exemple
+  reviewed: Revu le {date}
+  count: "{sources} références de sources dans {examples} exemples."
+
+not_found:
+  title: Introuvable
+  heading: Page introuvable
+  text: Essayez la {link}.
+  link: page d’accueil
+
+handout:
+  edition: Prévention du phishing · {edition}
+  you_see: Vous voyez
+  the_request: La demande
+  do_this: Faites ceci
+  quote: « {text} »
+  report_title: Signalez-le
+  report_text: Tout ce qui semblait bizarre, même sans y avoir donné suite.
+  directory: Contactez **l’informatique ou la sécurité** via **l’annuaire de l’entreprise**, pas via le message.
+  acted:
+    - "**Signalez vite.** La rapidité prime sur les reproches."
+    - "**Précisez quoi et quand :** connexion, code saisi, appli approuvée, contrôle à distance autorisé, programme lancé ou paiement."
+    - "**Indiquez l’appareil et les comptes** concernés, et qui vous a contacté et comment."
+    - "**Argent viré ?** Prévenez vite la finance et la banque. Gardez les messages ; ne supprimez et ne réinitialisez rien."
+  urgent_call: "Urgent : appelez {phone}."
+  reviewed: Revu le {date}.

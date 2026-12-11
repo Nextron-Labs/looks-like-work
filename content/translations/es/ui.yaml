@@ -1,0 +1,219 @@
+# Textos de la interfaz: botones, títulos y etiquetas de la web, la hoja
+# resumen y los clips. Los {marcadores} se dejan tal como están.
+
+language:
+  label: Idioma
+  choose: Elige tu idioma
+  other: Esta guía en otros idiomas
+
+nav:
+  tour: Recorrido
+  examples: Ejemplos
+  handout: Hoja resumen
+  report: Avisar
+  about: Acerca de
+  skip: Saltar al contenido
+  main: Principal
+
+footer:
+  reconstructions: >-
+    Todas las pantallas que se muestran aquí son recreaciones originales, no
+    capturas de un ataque real. Los nombres, las direcciones y los códigos son
+    inventados y no funcionan. Los nombres de empresas y productos se usan solo
+    para describir lo que ve el personal; esta guía no está afiliada a esas
+    empresas.
+  privacy: Este sitio funciona sin iniciar sesión y no usa cookies, analíticas ni solicitudes a terceros.
+  about_link: Sobre esta guía y sus fuentes
+  credit: "Creado por {author}. Un proyecto de {org}."
+
+contact:
+  team_default: TI o seguridad
+  label_button: App de correo
+  label_email: Correo
+  label_phone: Teléfono
+  label_chat: Chat
+  label_url: Intranet
+  short_fallback: TI o seguridad, a través del directorio de la empresa
+  phrase_fallback: TI o seguridad (busca su contacto en el directorio de la empresa)
+  urgent_phone: llama a {team} al {phone}
+  urgent_configured: contacta de inmediato con {team}
+  urgent_fallback: llama de inmediato a TI o seguridad (busca su contacto en el directorio de la empresa)
+  with_detail: "{team} ({detail})"
+  org_fallback: tu organización
+  Org_fallback: Tu organización
+  tour_url_fallback: pide el enlace a TI o a seguridad
+  directory: >-
+    Contacta con **el equipo de TI o de seguridad a través del directorio de
+    la empresa**. Busca tú sus datos en lugar de usar los que aparecen en el
+    mensaje del que avisas.
+
+tags:
+  decision: "Decisión:"
+  arrives_by: "Llega por:"
+  aimed_at: "Dirigido sobre todo a:"
+  channels: Canales
+  roles: Perfiles
+
+figure:
+  screen: Pantalla {n}
+  notice_on: En qué fijarse en la pantalla {n}
+  notice: En qué fijarse
+  reconstruction: Recreación
+  default_caption: Recreación original para formación. Los nombres, las direcciones y los códigos son inventados.
+
+clip:
+  heading: "Míralo: menos de un minuto, sin sonido"
+  heading_tour: Mira el clip (sin sonido, con subtítulos)
+  label: Clip explicativo
+  no_video: Tu navegador no puede reproducir este clip. La versión en texto de abajo recoge todo su contenido.
+  description: Clip sin sonido con los subtítulos en la imagen. A continuación hay una versión en texto.
+  missing: El clip de este ejemplo aún no se ha generado. La versión en texto de abajo recoge su contenido.
+  transcript: Versión en texto de este clip
+  title_card: Pantalla de título.
+  on_screen: "En pantalla:"
+  do_instead: "Haz esto en su lugar:"
+  closing_card: Pantalla final.
+  kicker: Parada {n} · {group}
+
+sources:
+  published: "Publicación: {date}"
+  updated: "actualización: {date}"
+  no_date: Fecha de publicación no indicada
+
+home:
+  start_tour: Empieza el recorrido de {minutes} minutos
+  browse: Ver los ejemplos
+  download_pdf: Descargar la hoja resumen (PDF)
+  groups_title: Cuatro decisiones, {n} ejemplos
+  groups_link: Ver y filtrar todos los ejemplos
+  decisions_label: Las cuatro decisiones
+  handout_title: Para llevar
+  handout_text: >-
+    Una hoja resumen de una página con seis de los ejemplos más útiles, dónde
+    avisar y qué hacer si alguien ya ha actuado. Imprímela, cuélgala en el
+    tablón o pégala en un correo.
+  handout_alt: Vista previa de la hoja resumen de una página
+  handout_button: Consigue la hoja resumen
+  handout_and_report: Hoja resumen y avisos
+  acted_link: Qué contarles si ya has actuado
+
+examples:
+  title: Ejemplos
+  lead: >-
+    Cada ejemplo empieza por lo que aparece en tu pantalla, nombra la petición
+    exacta y termina con lo que debes hacer en su lugar. Están agrupados por la
+    decisión a la que te enfrentas, porque la misma petición puede llegar por
+    correo, chat, teléfono o código QR.
+  filter_channel: Llega por
+  all_channels: Todos los canales
+  filter_role: Dirigido a
+  all_roles: Todos los perfiles
+  showing_all: Se muestran los {total} ejemplos.
+  showing_some: Se muestran {shown} de {total} ejemplos.
+  showing_some_everyone: Se muestran {shown} de {total} ejemplos, incluidos los dirigidos a todo el mundo.
+  number: N.º {n}
+  in_tour: En el recorrido
+
+example:
+  situation: La situación
+  convincing: Por qué resulta convincente
+  request: Qué te piden
+  impact: Qué podría pasar
+  do_instead: Haz esto en su lugar
+  acted: Si ya lo hiciste
+  report_to: Avisa a {report}.
+  what_to_tell: Qué contarles
+  notes: Notas de investigación
+  sources: Fuentes
+  reviewed: Entrada revisada el {date}.
+  in_tour: Forma parte del {link}.
+  tour_link: recorrido de 10 minutos
+  more: Más ejemplos
+
+tour:
+  start: Empezar
+  stops: "{n} paradas, de un minuto aproximadamente cada una."
+  safe_note: Aquí nada te pide una contraseña, un código ni una descarga. Todas las pantallas son dibujos.
+  no_js: JavaScript está desactivado, así que todas las paradas se muestran en una sola página. Cuando hayas decidido, abre «Mira qué pasa» debajo de cada pregunta.
+  stop_of: Parada {n} de {total}
+  what_you_see: Lo que ves
+  question: ¿Qué haces?
+  hint: Elige una opción para ver qué pasa.
+  hint_nojs: Elige una opción y luego abre «Mira qué pasa» aquí debajo.
+  see: Mira qué pasa
+  outcomes: Qué pasa con cada opción
+  asked: Lo que te pedían
+  impact: Qué podría pasar
+  do_instead: Haz esto en su lugar
+  full_entry: Lee la entrada completa de la guía
+  full_entry_after: con fuentes y notas de investigación.
+  recap: Resumen
+  recap_label: Resumen y avisos
+  last_stop: Última parada
+  get_handout: Consigue la hoja resumen de una página
+  browse_all: Ver los {n} ejemplos
+  again: Empezar de nuevo
+  back: Atrás
+  next: Siguiente
+  begin: Empezar el recorrido
+  nav: Recorrido
+  keys: [A, B, C, D, E]
+
+handout_page:
+  title: La hoja resumen de una página
+  download: Descargar
+  pdf: Hoja resumen imprimible (PDF, A4)
+  pdf_meta: Una página · {size} · se imprime en color o en blanco y negro
+  email_png: Imagen para el cuerpo de un correo (PNG)
+  email_png_meta: Una columna, 1280 px de ancho · {size}
+  a4_png: Hoja resumen A4 como imagen (PNG)
+  a4_png_meta: Para páginas de la intranet y chats · {size}
+  missing: La hoja resumen aún no se ha generado. Ejecuta `npm run handout`.
+  stale: "**Nota para editores:** el contenido o la configuración han cambiado desde que se generaron estos archivos. Ejecuta `npm run handout` y vuelve a generar el sitio."
+  by_email: Enviarla por correo
+  by_email_text: >-
+    Pega el PNG en el cuerpo del correo y añade el texto alternativo «{alt}».
+    Muchos clientes de correo bloquean las imágenes hasta que quien lo lee las
+    permite, así que incluye también la frase clave en el texto del correo:
+    *{rule}*
+  alt: "Parece trabajo: seis peticiones cotidianas ante las que parar"
+  image_alt: La hoja resumen. Su texto se repite en esta página.
+  says: Qué dice la hoja resumen
+  you_see: "Ves:"
+  the_request: "La petición:"
+  do_this: "Haz esto:"
+  other_languages: "En otros idiomas:"
+
+report_page:
+  title: Avisar
+  by_situation: "Si ya has actuado: según la situación"
+
+about_page:
+  credit_heading: "Quién está detrás"
+  credit_text: "«{title}» lo creó {author} ({handle} en X, antes Twitter): la guía, el recorrido, la hoja resumen y esta web. Es un proyecto de {org} que cualquier organización puede usar y adaptar gratis con la licencia MIT. Las correcciones y las ideas son bienvenidas en {repo}."
+  all_sources: Todas las fuentes por ejemplo
+  reviewed: Revisado el {date}
+  count: "{sources} referencias a fuentes en {examples} ejemplos."
+
+not_found:
+  title: No encontrada
+  heading: Página no encontrada
+  text: Prueba con la {link}.
+  link: página de inicio
+
+handout:
+  edition: Prevención de phishing · {edition}
+  you_see: Ves
+  the_request: La petición
+  do_this: Haz esto
+  quote: "«{text}»"
+  report_title: Avisa
+  report_text: Todo lo que te parezca raro, aunque no hayas hecho nada.
+  directory: Contacta con **TI o seguridad**. Búscalos en el **directorio de la empresa**, no en el mensaje.
+  acted:
+    - "**Avisa ya.** La rapidez importa más que las culpas."
+    - "**Di qué hiciste y cuándo:** iniciar sesión, introducir un código, aprobar una app, permitir el control remoto, ejecutar algo o pagar."
+    - "**Indica el dispositivo y las cuentas** afectados, y quién contactó contigo y cómo."
+    - "**¿Dinero enviado?** Avisa ya a Finanzas y al banco. Guarda los mensajes y no borres ni restablezcas nada."
+  urgent_call: "Urgencias: {phone}."
+  reviewed: "Revisión: {date}."

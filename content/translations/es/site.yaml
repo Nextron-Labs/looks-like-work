@@ -1,0 +1,141 @@
+title: Parece trabajo
+brand: Parece ==trabajo==
+subtitle: Guía práctica del phishing actual
+edition: Edición 2027
+edition_note: Publicada en diciembre de 2026 como aviso antes de Navidad, para usarla durante todo 2027.
+description: >-
+  Una guía práctica sobre el phishing disfrazado de trabajo cotidiano, con
+  ejemplos documentados, una hoja imprimible de una página y un recorrido
+  interactivo de 10 minutos para el personal.
+
+landing:
+  kicker: Para ventas, ingeniería, finanzas y todos los demás
+  heading: El phishing que te llega ahora ==parece trabajo==.
+  lead: >-
+    Un archivo que ha compartido un colega. Un enlace de reunión de un
+    comprador. Una prueba de programación de un reclutador. La respuesta de un
+    proveedor en un hilo que conoces. Esta guía repasa las peticiones ante las
+    que merece la pena pararse y qué hacer cuando tienes prisa, para que puedas
+    terminar el trabajo igualmente.
+  tour_note: Nueve situaciones breves. Sin iniciar sesión, sin puntuación, no se registra nada.
+
+rule:
+  title: La regla de los dos minutos
+  text: >-
+    Cuando un mensaje, una llamada o una página web te pida **iniciar sesión,
+    ejecutar algo, dejar entrar a alguien o mover dinero**, para. Contacta con
+    la persona o el servicio por una vía que ya conoces. Casi nada se rompe por
+    esperar dos minutos.
+  short: ¿Iniciar sesión, ejecutar, dejar entrar, pagar? Para. Usa una vía que ya conoces.
+
+groups:
+  - title: Antes de iniciar sesión o introducir un código
+    short: Iniciar sesión
+    question: ¿He empezado yo este inicio de sesión?
+  - title: Antes de ejecutar, instalar o pegar algo
+    short: Ejecutar algo
+    question: ¿Por qué necesitaría esta tarea que mi equipo ejecute algo?
+  - title: Antes de dejar entrar a alguien
+    short: Dejar entrar a alguien
+    question: ¿He pedido yo esta ayuda, y puedo contactar con esa persona por otra vía?
+  - title: Antes de mover dinero o cambiar datos de pago
+    short: Mover dinero
+    question: ¿Lo he confirmado por un canal en el que ya confío?
+
+channels:
+  email: Correo electrónico
+  email-thread: Respuesta en un hilo de correo existente
+  file-share: Aviso de archivo compartido
+  calendar: Invitación de calendario
+  website: Página web
+  search-ad: Resultado de búsqueda o anuncio
+  teams: Microsoft Teams
+  chat: App de chat (WhatsApp, Signal y similares)
+  phone: Llamada telefónica
+  video-call: Videollamada
+  linkedin: LinkedIn o portal de empleo
+  code-repo: Repositorio de código (GitHub, GitLab, Bitbucket)
+  sms: Mensaje de texto (SMS)
+  qr: Código QR
+  letter: Carta o paquete
+
+roles:
+  everyone: Todo el mundo
+  sales: Ventas y gestión de cuentas
+  engineering: Desarrollo e ingeniería
+  finance: Finanzas y pagos a proveedores
+  executives: Dirección y sus asistentes
+  hr: Recursos Humanos y nóminas
+  it: TI y soporte técnico
+  crm-users: Personas con acceso al CRM (Salesforce y similares)
+  customer-facing: Personal de atención al cliente
+
+verdicts:
+  safe: Buena decisión
+  partly: Mejor, pero no del todo
+  risky: Justo lo que quería el atacante
+
+tour:
+  title: El recorrido de 10 minutos
+  intro: >-
+    Nueve situaciones que parecen trabajo normal. En cada una verás lo que
+    aparece en tu pantalla, elegirás qué harías y luego verás qué pasa después
+    y una forma segura de terminar la tarea. No hay puntuación y no se
+    registra nada.
+  how_to: >-
+    Usa los botones Atrás y Siguiente, o Tab e Intro en el teclado. Cada
+    parada tiene un clip breve sin sonido, con subtítulos, y una versión en
+    texto.
+  recap_title: Qué recordar
+  recap_intro: >-
+    Canales distintos, las mismas pocas peticiones. Cuando una de ellas
+    aparezca sin esperarla, para y usa una vía que ya conoces.
+  finish: >-
+    Has terminado. Ten a mano la hoja resumen de una página y cuéntale a un
+    colega qué petición es la que más probablemente verá este mes.
+
+report:
+  title: Cómo avisar
+  lead: >-
+    Avisa de cualquier cosa que te haya parecido rara, aunque no hayas hecho
+    nada. Un aviso que resulta inofensivo cuesta unos minutos. Uno que no se da
+    puede costar mucho más.
+  where: "Dónde avisar: {{report}}."
+  acted_title: ¿Ya has hecho clic, aprobado, instalado o pagado?
+  acted_lead: >-
+    Avisa ahora y dilo claramente. La rapidez importa mucho más que buscar
+    culpables: en la primera hora aún se puede cortar el acceso y, a veces,
+    todavía se puede detener el dinero.
+  acted_urgent: "Ahora mismo: {{report_urgent}}."
+  share_title: Cuéntales
+  share:
+    - Qué hiciste, con tus palabras (abriste algo, iniciaste sesión, introdujiste un código, aprobaste una app, permitiste el control remoto, ejecutaste un comando o un archivo, pagaste o cambiaste datos bancarios).
+    - Cuándo pasó, con la mayor exactitud posible.
+    - Qué dispositivo y qué cuentas estaban implicados.
+    - Quién contactó contigo y cómo (dirección, número de teléfono, nombre en Teams, enlace al perfil).
+    - En los pagos, el importe, la fecha y la cuenta a la que fue el dinero.
+  keep_title: Conserva
+  keep:
+    - Conserva el mensaje, el chat o el registro de llamadas. No lo borres ni lo reenvíes a tus colegas.
+    - Deja el equipo encendido y sigue las instrucciones de TI sobre cómo desconectarlo.
+    - Si se ha movido dinero, avisa a Finanzas y al banco de inmediato. Cuanto antes se pida al banco que recupere un pago, más posibilidades hay.
+  not_sure: ¿No sabes si era real? Avisa igualmente y pregunta.
+
+handout:
+  title: Parece trabajo
+  subtitle: Seis peticiones cotidianas ante las que parar
+  intro: >-
+    Hoy, la mayor parte del phishing no parece phishing. Parece un archivo,
+    una reunión, una prueba, una factura. Cuando una de estas peticiones
+    aparezca sin esperarla, para y usa una vía que ya conoces.
+  seasonal_tip: >-
+    **¿Esperas paquetes?** Un SMS que pide una pequeña tasa de entrega, o un
+    código QR en un aviso o una pegatina: abre tú la página del pedido de la
+    tienda o la app del transportista.
+  more: "Guía completa y recorrido de 10 minutos: {{tour_url}}"
+  footer: >-
+    Los ejemplos son recreaciones basadas en informes publicados. Las fuentes
+    figuran en la guía práctica.
+
+about:
+  title: Sobre esta guía

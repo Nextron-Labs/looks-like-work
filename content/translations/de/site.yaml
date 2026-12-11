@@ -1,0 +1,146 @@
+# German text for content/site.yaml. Same keys and nesting as the English;
+# ids, icons, dates and tour_minutes come from the English file.
+
+title: Sieht aus wie Arbeit
+brand: Sieht aus wie ==Arbeit==
+subtitle: Ein Praxisleitfaden zu modernem Phishing
+edition: Ausgabe 2027
+edition_note: Im Dezember 2026 als Vorwarnung vor Weihnachten veröffentlicht, zur Nutzung im ganzen Jahr 2027.
+description: >-
+  Ein Praxisleitfaden zu Phishing, das wie normale Arbeit aussieht, mit
+  dokumentierten Beispielen, einem einseitigen Merkblatt zum Ausdrucken und
+  einer interaktiven 10-Minuten-Tour für Beschäftigte.
+
+landing:
+  kicker: Für Vertrieb, Entwicklung, Finanzen und alle anderen
+  heading: Phishing, das Sie heute erreicht, ==sieht aus wie Arbeit==.
+  lead: >-
+    Eine Datei, die ein Kollege geteilt hat. Ein Meeting-Link von einem
+    Einkäufer. Ein Programmiertest von einer Recruiterin. Die Antwort eines
+    Lieferanten in einem Verlauf, den Sie kennen. Dieser Leitfaden zeigt, bei
+    welchen Bitten Sie kurz innehalten sollten und was Sie tun können, wenn es
+    eilt, damit Sie Ihre Arbeit trotzdem erledigen.
+  tour_note: Neun kurze Situationen. Keine Anmeldung, keine Punkte, nichts wird gespeichert.
+
+rule:
+  title: Die Zwei-Minuten-Regel
+  text: >-
+    Eine Nachricht, ein Anruf oder eine Webseite will, dass Sie **sich
+    anmelden, etwas ausführen, jemandem Zugang geben oder zahlen**? Stopp.
+    Erreichen Sie die Person oder den Dienst über einen Weg, den Sie schon
+    kennen. Zwei Minuten zu warten schadet fast nie.
+  short: Anmelden, ausführen, Zugang geben, zahlen? Stopp. Nehmen Sie einen Weg, den Sie schon kennen.
+
+groups:
+  - title: Bevor Sie sich anmelden oder einen Code eingeben
+    short: Anmelden
+    question: Habe ich diese Anmeldung selbst gestartet?
+  - title: Bevor Sie etwas ausführen, installieren oder einfügen
+    short: Etwas ausführen
+    question: Warum sollte mein Computer für diese Aufgabe etwas ausführen müssen?
+  - title: Bevor Sie jemandem Zugang geben
+    short: Zugang geben
+    question: Habe ich um diese Hilfe gebeten, und kann ich die Person auf anderem Weg erreichen?
+  - title: Bevor Geld fließt oder sich Zahlungsdaten ändern
+    short: Geld überweisen
+    question: Habe ich das über einen Kanal bestätigt, dem ich schon vertraue?
+
+channels:
+  email: E-Mail
+  email-thread: Antwort in einem bestehenden E-Mail-Verlauf
+  file-share: Benachrichtigung über eine geteilte Datei
+  calendar: Kalendereinladung
+  website: Webseite
+  search-ad: Suchergebnis oder Anzeige
+  teams: Microsoft Teams
+  chat: Chat-App (WhatsApp, Signal und ähnliche)
+  phone: Telefonanruf
+  video-call: Videoanruf
+  linkedin: LinkedIn oder Jobportal
+  code-repo: Code-Repository (GitHub, GitLab, Bitbucket)
+  sms: SMS
+  qr: QR-Code
+  letter: Brief oder Paket
+
+roles:
+  everyone: Alle
+  sales: Vertrieb und Kundenbetreuung
+  engineering: Softwareentwicklung und Technik
+  finance: Finanzen und Kreditorenbuchhaltung
+  executives: Führungskräfte und ihre Assistenz
+  hr: Personal und Lohnabrechnung
+  it: IT und Helpdesk
+  crm-users: Personen mit CRM-Zugang (Salesforce und ähnliche)
+  customer-facing: Beschäftigte mit Kundenkontakt
+
+verdicts:
+  safe: Gute Entscheidung
+  partly: Besser, aber nicht ganz
+  risky: Genau das wollte der Angreifer
+
+tour:
+  title: Die 10-Minuten-Tour
+  intro: >-
+    Neun Situationen, die wie normale Arbeit aussehen. Bei jeder sehen Sie, was
+    auf Ihrem Bildschirm landet, wählen, was Sie tun würden, und sehen dann, was
+    als Nächstes passiert und wie Sie die Aufgabe sicher erledigen. Es gibt
+    keine Punkte, und nichts wird gespeichert.
+  how_to: >-
+    Nutzen Sie die Schaltflächen „Zurück“ und „Weiter“ oder auf der Tastatur
+    Tab und Eingabe. Jede Station hat einen kurzen Clip ohne Ton, mit
+    Untertiteln und einer Textfassung.
+  recap_title: Was Sie sich merken sollten
+  recap_intro: >-
+    Verschiedene Kanäle, immer dieselben wenigen Bitten. Wenn eine davon
+    unerwartet auftaucht, halten Sie inne und nehmen Sie einen Weg, den Sie
+    schon kennen.
+  finish: >-
+    Geschafft. Halten Sie das einseitige Merkblatt griffbereit, und erzählen
+    Sie einer Kollegin oder einem Kollegen, welche Bitte ihr oder ihm diesen
+    Monat am ehesten begegnen wird.
+
+report:
+  title: So melden Sie es
+  lead: >-
+    Melden Sie alles, was Ihnen seltsam vorkam, auch wenn Sie nicht darauf
+    reagiert haben. Eine Meldung, die sich als harmlos herausstellt, kostet ein
+    paar Minuten. Eine verpasste kann viel mehr kosten.
+  where: "Ihre Anlaufstelle für Meldungen: {{report}}."
+  acted_title: Schon geklickt, bestätigt, installiert, bezahlt?
+  acted_lead: >-
+    Melden Sie es sofort und sagen Sie es offen. Tempo zählt viel mehr als die
+    Schuldfrage: In der ersten Stunde lässt sich ein Zugang noch kappen und
+    Geld manchmal noch aufhalten.
+  acted_urgent: "Jetzt: {{report_urgent}}."
+  share_title: Teilen Sie mit
+  share:
+    - Was Sie getan haben, in Ihren eigenen Worten (geöffnet, angemeldet, einen Code eingegeben, eine App genehmigt, Fernsteuerung erlaubt, einen Befehl oder eine Datei ausgeführt, bezahlt oder Bankdaten geändert).
+    - Wann es passiert ist, so genau wie möglich.
+    - Welches Gerät und welche Konten betroffen waren.
+    - Wer Sie kontaktiert hat und wie (Adresse, Telefonnummer, Name in Teams, Profillink).
+    - "Bei Zahlungen: Betrag, Datum und das Konto, auf das das Geld ging."
+  keep_title: Aufbewahren
+  keep:
+    - Bewahren Sie die Nachricht, den Chat oder die Anrufliste auf. Löschen Sie nichts, und leiten Sie es nicht an Kollegen weiter.
+    - Lassen Sie Ihren Computer eingeschaltet, und folgen Sie den Anweisungen der IT, ob und wie Sie ihn vom Netz trennen.
+    - Wenn Geld geflossen ist, informieren Sie sofort die Finanzabteilung und die Bank. Je früher eine Bank gebeten wird, eine Zahlung zurückzurufen, desto besser die Chancen.
+  not_sure: Unsicher, ob es echt war? Trotzdem melden und nachfragen.
+
+handout:
+  title: Sieht aus wie Arbeit
+  subtitle: Sechs alltägliche Bitten zum Innehalten
+  intro: >-
+    Phishing sieht heute meist nicht nach Phishing aus, sondern nach einer
+    Datei, einem Meeting, einem Test, einer Rechnung. Kommt eine dieser Bitten
+    unerwartet: Stopp, und nehmen Sie einen Weg, den Sie schon kennen.
+  seasonal_tip: >-
+    **Sie erwarten Pakete?** SMS mit kleiner Zustellgebühr oder QR-Code auf
+    Karte oder Aufkleber: Öffnen Sie stattdessen selbst die Bestellseite des
+    Shops oder die App des Paketdienstes.
+  more: "Leitfaden und 10-Minuten-Tour: {{tour_url}}"
+  footer: >-
+    Die Beispiele sind Nachbildungen auf Grundlage veröffentlichter Berichte.
+    Die Quellen stehen im Leitfaden.
+
+about:
+  title: Über diesen Leitfaden

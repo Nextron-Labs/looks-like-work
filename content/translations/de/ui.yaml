@@ -1,0 +1,220 @@
+# German text for content/ui.yaml. Same keys and nesting as the English;
+# {placeholders} are filled in by the build and stay as they are.
+
+language:
+  label: Sprache
+  choose: Sprache wählen
+  other: Dieser Leitfaden in anderen Sprachen
+
+nav:
+  tour: Tour
+  examples: Beispiele
+  handout: Merkblatt
+  report: Melden
+  about: Über
+  skip: Zum Inhalt springen
+  main: Hauptnavigation
+
+footer:
+  reconstructions: >-
+    Jeder Bildschirm hier ist eine eigene Nachbildung, kein Screenshot eines
+    echten Angriffs. Namen, Adressen und Codes sind erfunden und funktionieren
+    nicht. Firmen- und Produktnamen stehen nur da, um zu beschreiben, was
+    Beschäftigte sehen; dieser Leitfaden steht in keiner Verbindung zu diesen
+    Unternehmen.
+  privacy: Diese Website funktioniert ohne Anmeldung und verwendet keine Cookies, keine Analyse und keine Anfragen an Dritte.
+  about_link: Über diesen Leitfaden und seine Quellen
+  credit: "Erstellt von {author}. Ein Projekt von {org}."
+
+contact:
+  team_default: IT oder IT-Sicherheit
+  label_button: Mail-App
+  label_email: E-Mail
+  label_phone: Telefon
+  label_chat: Chat
+  label_url: Intranet
+  short_fallback: IT oder IT-Sicherheit, über das Unternehmensverzeichnis
+  phrase_fallback: IT oder IT-Sicherheit (zu finden im Unternehmensverzeichnis)
+  urgent_phone: Rufen Sie {team} unter {phone} an
+  urgent_configured: Wenden Sie sich sofort an {team}
+  urgent_fallback: Rufen Sie sofort IT oder IT-Sicherheit an (zu finden im Unternehmensverzeichnis)
+  with_detail: "{team} ({detail})"
+  org_fallback: Ihre Organisation
+  Org_fallback: Ihre Organisation
+  tour_url_fallback: Link bei IT oder IT-Sicherheit erfragen
+  directory: >-
+    Wenden Sie sich **über das Unternehmensverzeichnis an IT oder
+    IT-Sicherheit**. Suchen Sie die Kontaktdaten selbst heraus, statt die aus
+    der Nachricht zu verwenden, die Sie melden.
+
+tags:
+  decision: "Entscheidung:"
+  arrives_by: "Kommt über:"
+  aimed_at: "Zielt meist auf:"
+  channels: Kanäle
+  roles: Rollen
+
+figure:
+  screen: Bildschirm {n}
+  notice_on: Worauf Sie auf Bildschirm {n} achten sollten
+  notice: Worauf Sie achten sollten
+  reconstruction: Nachbildung
+  default_caption: Eigene Nachbildung für Schulungszwecke. Namen, Adressen und Codes sind erfunden.
+
+clip:
+  heading: "Ansehen: unter einer Minute, ohne Ton"
+  heading_tour: Clip ansehen (ohne Ton, mit Untertiteln)
+  label: Erklärclip
+  no_video: Ihr Browser kann diesen Clip nicht abspielen. Die Textfassung unten enthält alles, was darin vorkommt.
+  description: Clip ohne Ton, mit Untertiteln im Bild. Danach folgt eine Textfassung.
+  missing: Der Clip zu diesem Beispiel wurde noch nicht erstellt. Die Textfassung unten enthält alles, was darin vorkommt.
+  transcript: Textfassung dieses Clips
+  title_card: Titelkarte.
+  on_screen: "Im Bild:"
+  do_instead: "Stattdessen:"
+  closing_card: Abschlusskarte.
+  kicker: Station {n} · {group}
+
+sources:
+  published: "Veröffentlicht: {date}"
+  updated: "aktualisiert: {date}"
+  no_date: Veröffentlichungsdatum nicht angegeben
+
+home:
+  start_tour: Die {minutes}-Minuten-Tour starten
+  browse: Beispiele ansehen
+  download_pdf: Merkblatt herunterladen (PDF)
+  groups_title: Vier Entscheidungen, {n} Beispiele
+  groups_link: Alle Beispiele ansehen und filtern
+  decisions_label: Die vier Entscheidungen
+  handout_title: Zum Mitnehmen
+  handout_text: >-
+    Ein einseitiges Merkblatt mit sechs der nützlichsten Beispiele, den
+    Meldewegen und dem, was zu tun ist, wenn schon jemand reagiert hat.
+    Drucken Sie es aus, hängen Sie es auf oder fügen Sie es in eine E-Mail
+    ein.
+  handout_alt: Vorschau des einseitigen Merkblatts
+  handout_button: Zum Merkblatt
+  handout_and_report: Merkblatt und Melden
+  acted_link: Was Sie sagen sollten, wenn es schon passiert ist
+
+examples:
+  title: Beispiele
+  lead: >-
+    Jedes Beispiel beginnt mit dem, was auf Ihrem Bildschirm landet, nennt die
+    genaue Bitte und endet mit dem, was Sie stattdessen tun können. Sortiert
+    ist nach der Entscheidung, vor der Sie stehen, denn dieselbe Bitte kann
+    per E-Mail, Chat, Telefon oder QR-Code kommen.
+  filter_channel: Kommt über
+  all_channels: Alle Kanäle
+  filter_role: Zielt auf
+  all_roles: Alle Rollen
+  showing_all: Alle {total} Beispiele werden angezeigt.
+  showing_some: "{shown} von {total} Beispielen werden angezeigt."
+  showing_some_everyone: "{shown} von {total} Beispielen werden angezeigt, einschließlich derer, die alle betreffen."
+  number: Nr. {n}
+  in_tour: In der Tour
+
+example:
+  situation: Die Situation
+  convincing: Warum es überzeugt
+  request: Was Sie tun sollen
+  impact: Was passieren kann
+  do_instead: Stattdessen
+  acted: Wenn es schon passiert ist
+  report_to: "Ihre Anlaufstelle für Meldungen: {report}."
+  what_to_tell: Was Sie dort sagen sollten
+  notes: Recherchenotizen
+  sources: Quellen
+  reviewed: Eintrag geprüft am {date}.
+  in_tour: Teil der {link}.
+  tour_link: 10-Minuten-Tour
+  more: Weitere Beispiele
+
+tour:
+  start: Starten
+  stops: "{n} Stationen, je etwa eine Minute."
+  safe_note: Hier werden Sie nie nach einem Passwort, einem Code oder einem Download gefragt. Jeder Bildschirm ist eine Zeichnung.
+  no_js: JavaScript ist ausgeschaltet, deshalb stehen alle Stationen auf einer Seite. Öffnen Sie „Was passiert dann?“ unter jeder Frage, nachdem Sie sich entschieden haben.
+  stop_of: Station {n} von {total}
+  what_you_see: Was Sie sehen
+  question: Was tun Sie?
+  hint: Wählen Sie eine Antwort, um zu sehen, was passiert.
+  hint_nojs: Wählen Sie eine Antwort und öffnen Sie dann unten „Was passiert dann?“.
+  see: Was passiert dann?
+  outcomes: Wie jede Antwort ausgeht
+  asked: Was Sie tun sollten
+  impact: Was passieren kann
+  do_instead: Stattdessen
+  full_entry: Vollständiger Eintrag im Leitfaden
+  full_entry_after: mit Quellen und Recherchenotizen.
+  recap: Zusammenfassung
+  recap_label: Zusammenfassung und Melden
+  last_stop: Letzte Station
+  get_handout: Zum einseitigen Merkblatt
+  browse_all: Alle {n} Beispiele ansehen
+  again: Noch einmal
+  back: Zurück
+  next: Weiter
+  begin: Tour starten
+  nav: Tour
+  keys: [A, B, C, D, E]
+
+handout_page:
+  title: Das einseitige Merkblatt
+  download: Herunterladen
+  pdf: Merkblatt zum Ausdrucken (PDF, A4)
+  pdf_meta: Eine Seite · {size} · druckbar in Farbe oder Schwarz-Weiß
+  email_png: Bild für den Text einer E-Mail (PNG)
+  email_png_meta: Einspaltig, 1280 px breit · {size}
+  a4_png: A4-Merkblatt als Bild (PNG)
+  a4_png_meta: Für Intranetseiten und Chats · {size}
+  missing: Das Merkblatt wurde noch nicht erstellt. Führen Sie `npm run handout` aus.
+  stale: "**Hinweis für die Redaktion:** Inhalt oder Einstellungen haben sich geändert, seit diese Dateien erstellt wurden. Führen Sie `npm run handout` aus und bauen Sie die Website neu."
+  by_email: Per E-Mail verschicken
+  by_email_text: >-
+    Fügen Sie das PNG in den Text der E-Mail ein und geben Sie den
+    Alternativtext „{alt}“ an. Viele Mailprogramme blockieren Bilder, bis
+    die Empfänger sie zulassen. Schreiben Sie den wichtigsten Satz deshalb
+    auch in den Text: *{rule}*
+  alt: "Sieht aus wie Arbeit: sechs alltägliche Bitten zum Innehalten"
+  image_alt: Das Merkblatt. Sein Text steht auch auf dieser Seite.
+  says: Was auf dem Merkblatt steht
+  you_see: "Sie sehen:"
+  the_request: "Die Bitte:"
+  do_this: "Stattdessen:"
+  other_languages: "In anderen Sprachen:"
+
+report_page:
+  title: Melden
+  by_situation: "Wenn es schon passiert ist: nach Situation"
+
+about_page:
+  credit_heading: "Wer dahintersteht"
+  credit_text: "„{title}“ wurde von {author} erstellt ({handle} auf X, früher Twitter): der Leitfaden, die Tour, das Merkblatt und diese Website. Es ist ein Projekt von {org}, das jede Organisation unter der MIT-Lizenz kostenlos nutzen und anpassen darf. Korrekturen und Ideen sind auf {repo} willkommen."
+  all_sources: Alle Quellen nach Beispiel
+  reviewed: Geprüft am {date}
+  count: "{sources} Quelleneinträge in {examples} Beispielen."
+
+not_found:
+  title: Nicht gefunden
+  heading: Seite nicht gefunden
+  text: Versuchen Sie es mit der {link}.
+  link: Startseite
+
+handout:
+  edition: Schutz vor Phishing · {edition}
+  you_see: Sie sehen
+  the_request: Die Bitte
+  do_this: Stattdessen
+  quote: "„{text}“"
+  report_title: Melden Sie es
+  report_text: Alles, was seltsam wirkte, auch wenn Sie nichts getan haben.
+  directory: An **IT oder IT-Sicherheit** wenden, zu finden im **Unternehmensverzeichnis**, nicht in der Nachricht.
+  acted:
+    - "**Sofort melden.** Tempo zählt mehr als die Schuldfrage."
+    - "**Sagen, was Sie wann getan haben:** angemeldet, Code eingegeben, App genehmigt, Fernsteuerung erlaubt, etwas ausgeführt oder bezahlt."
+    - "**Betroffene Geräte und Konten nennen**, und wer Sie wie kontaktiert hat."
+    - "**Geld überwiesen?** Sofort Finanzabteilung und Bank informieren. Nachrichten behalten, nichts löschen oder zurücksetzen."
+  urgent_call: "Dringend: {phone} anrufen."
+  reviewed: Geprüft am {date}.

@@ -1,0 +1,233 @@
+# Interface text: buttons, headings and labels of the website, the handout
+# and the clips. The editorial text lives in site.yaml and examples/.
+#
+# {name} placeholders are filled in by the build (numbers, dates, links);
+# keep them as they are. **Bold** and *italic* work where the text is
+# Markdown; most labels are plain text.
+
+language:
+  # Shown on the language menu and the language chooser.
+  label: Language
+  choose: Choose your language
+  other: This guide in other languages
+
+nav:
+  tour: Tour
+  examples: Examples
+  handout: Handout
+  report: Report
+  about: About
+  skip: Skip to content
+  main: Main
+
+footer:
+  reconstructions: >-
+    Every screen shown here is an original reconstruction, not a screenshot
+    of a real attack. Names, addresses and codes are invented and inert.
+    Company and product names are used only to describe what employees see;
+    this guide is not affiliated with those companies.
+  privacy: This site works without signing in and does not use cookies, analytics or third-party requests.
+  about_link: About this guide and its sources
+  credit: "Created by {author}. A {org} project."
+
+# Who to report to, built from config.yaml. {team}, {email} and {phone} come
+# from there.
+contact:
+  team_default: IT or security
+  label_button: Mail app
+  label_email: Email
+  label_phone: Phone
+  label_chat: Chat
+  label_url: Intranet
+  # When config.yaml has no reporting contact:
+  short_fallback: IT or security, through the company directory
+  phrase_fallback: IT or security (find them in the company directory)
+  urgent_phone: call {team} on {phone}
+  urgent_configured: contact {team} straight away
+  urgent_fallback: call IT or security straight away (find them in the company directory)
+  # How the contact is written in running text, for example "IT Security (security@acme.example)".
+  with_detail: "{team} ({detail})"
+  # Placeholders in site.yaml and the examples
+  org_fallback: your organization
+  Org_fallback: Your organization
+  tour_url_fallback: ask IT or security for the link
+  directory: >-
+    Contact **IT or security through the company directory**. Look them up
+    yourself rather than using contact details from the message you're
+    reporting.
+
+tags:
+  decision: "Decision:"
+  arrives_by: "Arrives by:"
+  aimed_at: "Most often aimed at:"
+  channels: Channels
+  roles: Roles
+
+figure:
+  screen: Screen {n}
+  notice_on: What to notice on screen {n}
+  notice: What to notice
+  reconstruction: Reconstruction
+  default_caption: Original reconstruction for training. Names, addresses and codes are invented.
+
+clip:
+  heading: "Watch it: under a minute, no sound needed"
+  heading_tour: Watch the clip (silent, captioned)
+  label: Explainer clip
+  no_video: Your browser can't play this clip. The text version below covers everything in it.
+  description: Silent clip with captions in the picture. A text version follows.
+  missing: The clip for this example hasn't been generated yet. The text version below covers it.
+  transcript: Text version of this clip
+  title_card: Title card.
+  on_screen: "On screen:"
+  do_instead: "Do this instead:"
+  closing_card: Closing card.
+  # On the clip's title card: "Stop 3 · Before you run, install or paste anything"
+  kicker: Stop {n} · {group}
+
+sources:
+  published: Published {date}
+  updated: updated {date}
+  no_date: Publication date not stated
+
+home:
+  start_tour: Start the {minutes}-minute tour
+  browse: Browse the examples
+  download_pdf: Download the handout (PDF)
+  groups_title: Four decisions, {n} examples
+  groups_link: Browse and filter all examples
+  decisions_label: The four decisions
+  handout_title: Take it with you
+  handout_text: >-
+    A one-page handout with six of the most useful examples, where to report,
+    and what to do if someone already acted. Print it, pin it, or paste it
+    into an email.
+  handout_alt: Preview of the one-page handout
+  handout_button: Get the handout
+  handout_and_report: Handout and reporting
+  acted_link: What to tell them if you already acted
+
+examples:
+  title: Examples
+  lead: >-
+    Each example starts with what lands on your screen, names the exact
+    request, and ends with what to do instead. Grouped by the decision you
+    face, because the same request can arrive by email, chat, phone or QR code.
+  filter_channel: Arrives by
+  all_channels: All channels
+  filter_role: Aimed at
+  all_roles: All roles
+  showing_all: Showing all {total} examples.
+  showing_some: Showing {shown} of {total} examples.
+  showing_some_everyone: Showing {shown} of {total} examples, including those that target everyone.
+  number: No. {n}
+  in_tour: In the tour
+
+example:
+  situation: The situation
+  convincing: Why it's convincing
+  request: What you're asked to do
+  impact: What could happen
+  do_instead: Do this instead
+  acted: If you already did it
+  # {report} is the reporting contact.
+  report_to: Report it to {report}.
+  what_to_tell: What to tell them
+  notes: Research notes
+  sources: Sources
+  reviewed: Entry reviewed {date}.
+  # {link} is a link to the tour, with the text from tour_link.
+  in_tour: Part of the {link}.
+  tour_link: 10-minute tour
+  more: More examples
+
+tour:
+  start: Start
+  stops: "{n} stops, about a minute each."
+  safe_note: Nothing here asks for a password, a code or a download. Every screen is a drawing.
+  no_js: JavaScript is off, so all stops are shown on one page. Open "See what happens" under each question after you've decided.
+  stop_of: Stop {n} of {total}
+  what_you_see: What you see
+  question: What do you do?
+  hint: Pick one to see what happens.
+  hint_nojs: Pick one, then open "See what happens" below.
+  see: See what happens
+  outcomes: How each choice plays out
+  asked: What you were asked to do
+  impact: What could happen
+  do_instead: Do this instead
+  full_entry: Read the full field guide entry
+  full_entry_after: with sources and research notes.
+  recap: Recap
+  recap_label: Recap and reporting
+  last_stop: Last stop
+  get_handout: Get the one-page handout
+  browse_all: Browse all {n} examples
+  again: Start again
+  back: Back
+  next: Next
+  begin: Start the tour
+  nav: Tour
+  # The letters on the answer buttons, in order.
+  keys: [A, B, C, D, E]
+
+handout_page:
+  title: The one-page handout
+  download: Download
+  pdf: Printable handout (PDF, A4)
+  pdf_meta: One page · {size} · prints in colour or black and white
+  email_png: Image for an email body (PNG)
+  email_png_meta: Single column, 1280 px wide · {size}
+  a4_png: A4 handout as an image (PNG)
+  a4_png_meta: For intranet pages and chat · {size}
+  missing: The handout has not been generated yet. Run `npm run handout`.
+  stale: "**Note for editors:** the content or settings changed since these files were generated. Run `npm run handout` and rebuild."
+  by_email: Sending it by email
+  # {alt} is the suggested alt text, {rule} the short rule from site.yaml.
+  by_email_text: >-
+    Paste the PNG into the email body and add the alt text "{alt}". Many mail
+    clients block images until the reader allows them, so keep the key
+    sentence in the email text too: *{rule}*
+  alt: "Looks like work: six everyday requests to pause on"
+  image_alt: The handout. Its text is repeated on this page.
+  says: What the handout says
+  you_see: "You see:"
+  the_request: "The request:"
+  do_this: "Do this:"
+  other_languages: "In other languages:"
+
+report_page:
+  title: Report
+  by_situation: "If you already acted: by situation"
+
+about_page:
+  credit_heading: "Who made this"
+  credit_text: "{title} was created by {author} ({handle} on X, formerly Twitter): the field guide, the tour, the handout and this website. It is a {org} project, free for any organization to use and adapt under the MIT License. Corrections and ideas are welcome on {repo}."
+  all_sources: All sources by example
+  reviewed: Reviewed {date}
+  count: "{sources} source entries across {examples} examples."
+
+not_found:
+  title: Not found
+  heading: Page not found
+  text: Try the {link}.
+  link: start page
+
+# The printed handout and its email image.
+handout:
+  edition: Phishing awareness · {edition}
+  you_see: You see
+  the_request: The request
+  do_this: Do this
+  # How the request is quoted on the cards.
+  quote: "“{text}”"
+  report_title: Report it
+  report_text: Anything that felt off, even if you didn't act on it.
+  directory: Contact **IT or security**. Find them in the **company directory**, not in the message.
+  acted:
+    - "**Report it now.** Speed matters more than blame."
+    - "**Say what you did and when:** signed in, entered a code, approved an app, allowed remote control, ran something, or paid."
+    - "**Name the device and accounts** involved, and who contacted you and how."
+    - "**Money sent?** Tell Finance and the bank at once. Keep the messages, and don't delete or reset anything."
+  urgent_call: "Urgent: call {phone}."
+  reviewed: Reviewed {date}.

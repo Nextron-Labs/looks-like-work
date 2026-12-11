@@ -1,0 +1,31 @@
+{
+  "name": "looks-like-work",
+  "version": "2027.1.0",
+  "private": true,
+  "description": "A field guide to phishing disguised as everyday work, with documented examples, a printable one-pager, and a 10-minute interactive tour for employees.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "handout": "node scripts/handout.mjs",
+    "clips": "node scripts/clips.mjs",
+    "all": "node scripts/clips.mjs && node scripts/handout.mjs && node scripts/build.mjs && node scripts/check.mjs",
+    "translations": "node scripts/translations.mjs"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible-mono": "5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "5.3.1",
+    "@fontsource/nunito": "5.3.1",
+    "marked": "18.4.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

@@ -1,0 +1,158 @@
+# Kit-wide text shared by the website, the handout and the clips.
+# Placeholders in {{double braces}} are filled from config.yaml:
+#   {{org}} / {{Org}}   organization name, or "your organization"
+#   {{report}}          who to report to (falls back to the company directory)
+#   {{report_urgent}}   what to do right now if someone already acted
+#   {{tour_url}}        where the tour lives, or "ask IT for the link"
+
+title: Looks Like Work
+# The wordmark in the header, on the handout and in the clips. ==Marked==
+# words get the highlighter.
+brand: Looks like ==work==
+subtitle: A field guide to modern phishing
+edition: 2027 edition
+edition_note: Published in December 2026 as a heads-up before Christmas, for use throughout 2027.
+reviewed: 2026-12-11
+description: >-
+  A field guide to phishing disguised as everyday work, with documented
+  examples, a printable one-pager, and a 10-minute interactive tour for
+  employees.
+tour_minutes: 10
+
+landing:
+  kicker: For sales, engineering, finance and everyone else
+  heading: The phishing that reaches you now ==looks like work==.
+  lead: >-
+    A file a colleague shared. A meeting link from a buyer. A coding test from
+    a recruiter. A supplier's reply in a thread you know. This guide walks
+    through the requests worth pausing on, and what to do when you are in a
+    hurry, so you can still finish the job.
+  tour_note: Nine short situations. No sign-in, no score, nothing is recorded.
+
+rule:
+  title: The two-minute rule
+  text: >-
+    When a message, call or web page asks you to **sign in, run something, let
+    someone in or move money**, stop. Reach the person or the service through a
+    route you already know. Almost nothing breaks because it waited two minutes.
+  short: Sign in, run, let in, pay? Stop. Use a route you already know.
+
+groups:
+  - id: sign-in
+    icon: key
+    title: Before you sign in or enter a code
+    short: Signing in
+    question: Did I start this sign-in myself?
+  - id: run
+    icon: terminal
+    title: Before you run, install or paste anything
+    short: Running something
+    question: Why would this task need my computer to run something?
+  - id: access
+    icon: door
+    title: Before you let someone in
+    short: Letting someone in
+    question: Did I ask for this help, and can I reach them another way?
+  - id: money
+    icon: coins
+    title: Before money or payment details change
+    short: Moving money
+    question: Have I confirmed this through a channel I already trust?
+
+# Labels for the channel and role tags used in the examples.
+channels:
+  email: Email
+  email-thread: Reply in an existing email thread
+  file-share: File-sharing notification
+  calendar: Calendar invitation
+  website: Web page
+  search-ad: Search result or ad
+  teams: Microsoft Teams
+  chat: Chat app (WhatsApp, Signal and similar)
+  phone: Phone call
+  video-call: Video call
+  linkedin: LinkedIn or job site
+  code-repo: Code repository (GitHub, GitLab, Bitbucket)
+  sms: Text message
+  qr: QR code
+  letter: Letter or parcel
+
+roles:
+  everyone: Everyone
+  sales: Sales and account managers
+  engineering: Developers and engineers
+  finance: Finance and accounts payable
+  executives: Executives and their assistants
+  hr: HR and payroll
+  it: IT and help desk
+  crm-users: People with CRM access (Salesforce and similar)
+  customer-facing: Customer-facing staff
+
+verdicts:
+  safe: Good call
+  partly: Better, but not quite
+  risky: That's what the attacker wanted
+
+tour:
+  title: The 10-minute tour
+  intro: >-
+    Nine situations that look like ordinary work. For each one you'll see
+    what lands on your screen, choose what you would do, then see what happens
+    next and a safe way to finish the task. There is no score and nothing is
+    recorded.
+  how_to: >-
+    Use the Back and Next buttons, or Tab and Enter on a keyboard. Each stop
+    has a short silent clip with captions and a text version of it.
+  recap_title: What to remember
+  recap_intro: >-
+    Different channels, same few requests. When one of them shows up
+    unexpectedly, pause and use a route you already know.
+  finish: >-
+    You're done. Keep the one-page handout nearby, and tell a colleague about
+    the request they're most likely to see this month.
+
+report:
+  title: How to report
+  lead: >-
+    Report anything that felt off, even if you didn't act on it. A report
+    that turns out to be harmless costs a few minutes. A missed one can cost
+    much more.
+  where: Report to {{report}}.
+  acted_title: Already clicked, approved, installed or paid?
+  acted_lead: >-
+    Report it now and say so plainly. Speed matters far more than blame:
+    the first hour is when access can still be cut off and money can
+    sometimes still be stopped.
+  acted_urgent: "Right now: {{report_urgent}}."
+  share_title: Tell them
+  share:
+    - What you did, in your own words (opened, signed in, entered a code, approved an app, allowed remote control, ran a command or file, paid or changed bank details).
+    - When it happened, as closely as you can.
+    - Which device and which accounts were involved.
+    - Who contacted you and how (address, phone number, Teams name, profile link).
+    - For payments, the amount, the date, and the account it went to.
+  keep_title: Keep
+  keep:
+    - Keep the message, the chat or the call log. Don't delete or forward it to colleagues.
+    - Leave your computer switched on, and follow IT's instructions about disconnecting it.
+    - If money moved, tell Finance and the bank at once. The sooner a bank is asked to recall a payment, the better the chance.
+  not_sure: Not sure whether it was real? Report it anyway, and ask.
+
+handout:
+  title: Looks like work
+  subtitle: Six everyday requests to pause on
+  intro: >-
+    Most phishing today doesn't look like phishing. It looks like a file, a
+    meeting, a test, an invoice. When one of these requests shows up
+    unexpectedly, stop and use a route you already know.
+  seasonal_tip: >-
+    **Expecting parcels?** A text asking for a small delivery fee, or a QR code
+    on a card or sticker: open the shop's order page or the carrier's app
+    yourself instead.
+  more: "Full guide and 10-minute tour: {{tour_url}}"
+  footer: >-
+    Examples are reconstructions based on published reporting. Sources are
+    listed in the field guide.
+
+about:
+  title: About this guide

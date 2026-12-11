@@ -1,0 +1,26 @@
+/* Handout, Friendly look */
+:root {
+  --h-font: "Nunito", system-ui, sans-serif;
+  --h-head-font: "Nunito", system-ui, sans-serif;
+  --h-ink: #2b2540;
+  --h-ink-2: #5d5677;
+  --h-line: #e0daf2;
+  --h-hi: #ffd84a;
+  --h-hi-soft: #fff4c7;
+  --h-red: #b4233a;
+  --h-red-ink: #93192d;
+  --h-red-soft: #fde7ea;
+  --h-green: #127349;
+  --h-green-soft: #ffffff;
+}
+h1 { font-weight: 900; }
+.hl { background: var(--h-hi); border-radius: 1.2mm; padding: 0 .15em; }
+.a4 .card { background: var(--accent-soft); border: 0; border-radius: 4mm; }
+.email .card { background: var(--accent-soft); border: 0; border-radius: 18px; }
+.a4 .rule { border: 0; border-radius: 4mm; }
+.email .rule { border: 0; border-radius: 18px; }
+.a4 .report { border: 0; background: #f1eefc; border-radius: 4mm; }
+.email .report { border: 0; background: #f1eefc; border-radius: 18px; }
+.a4 .acted { border: 0; border-radius: 4mm; }
+.email .acted { border: 0; border-radius: 18px; }
+.a4 .brand-row, .email .brand-row { border-bottom: 0; }

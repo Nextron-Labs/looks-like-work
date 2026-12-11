@@ -1,0 +1,146 @@
+# Texte commun au site, à la fiche mémo et aux clips (traduction française de
+# content/site.yaml). Les {{placeholders}} sont remplis à partir de config.yaml.
+
+title: On dirait du travail
+brand: On dirait du ==travail==
+subtitle: Guide pratique du phishing moderne
+edition: Édition 2027
+edition_note: Publié en décembre 2026 pour vous mettre en garde avant Noël, à utiliser tout au long de 2027.
+description: >-
+  Un guide pratique du phishing déguisé en travail quotidien, avec des
+  exemples documentés, une fiche mémo d’une page à imprimer et un parcours
+  interactif de 10 minutes pour les collaborateurs.
+
+landing:
+  kicker: Pour la vente, l’ingénierie, la finance et tous les autres
+  heading: Aujourd’hui, le phishing qui vous arrive ==ressemble à du travail==.
+  lead: >-
+    Un fichier partagé par un collègue. Un lien de réunion envoyé par un
+    acheteur. Un test de code proposé par un recruteur. La réponse d’un
+    fournisseur dans un fil que vous connaissez. Ce guide passe en revue les
+    demandes qui méritent une pause, et ce qu’il faut faire quand vous êtes
+    pressé, pour que vous puissiez quand même terminer votre travail.
+  tour_note: Neuf courtes situations. Pas de connexion, pas de score, rien n’est enregistré.
+
+rule:
+  title: La règle des deux minutes
+  text: >-
+    Si un message, un appel ou une page web vous demande de **vous connecter,
+    exécuter quelque chose, laisser entrer quelqu’un ou payer**, stop. Joignez
+    la personne ou le service par un moyen que vous connaissez déjà. Attendre
+    deux minutes ne casse presque rien.
+  short: Se connecter, exécuter, laisser entrer, payer ? Stop. Passez par un moyen que vous connaissez déjà.
+
+groups:
+  - title: Avant de vous connecter ou de saisir un code
+    short: Se connecter
+    question: Est-ce moi qui ai lancé cette connexion ?
+  - title: Avant d’exécuter, d’installer ou de coller quoi que ce soit
+    short: Exécuter quelque chose
+    question: Pourquoi cette tâche aurait-elle besoin que mon ordinateur exécute quelque chose ?
+  - title: Avant de laisser entrer quelqu’un
+    short: Laisser entrer quelqu’un
+    question: Ai-je demandé cette aide, et puis-je joindre ces personnes autrement ?
+  - title: Avant de virer de l’argent ou de modifier des coordonnées de paiement
+    short: Virer de l’argent
+    question: L’ai-je confirmé par un canal auquel je fais déjà confiance ?
+
+# Libellés des canaux et des publics utilisés dans les exemples.
+channels:
+  email: E-mail
+  email-thread: Réponse dans un fil d’e-mails existant
+  file-share: Notification de partage de fichier
+  calendar: Invitation d’agenda
+  website: Page web
+  search-ad: Résultat de recherche ou annonce
+  teams: Microsoft Teams
+  chat: Messagerie instantanée (WhatsApp, Signal et autres)
+  phone: Appel téléphonique
+  video-call: Visioconférence
+  linkedin: LinkedIn ou site d’emploi
+  code-repo: Dépôt de code (GitHub, GitLab, Bitbucket)
+  sms: SMS
+  qr: QR code
+  letter: Courrier ou colis
+
+roles:
+  everyone: Tout le monde
+  sales: Commerciaux et chargés de compte
+  engineering: Développeurs et ingénieurs
+  finance: Finance et comptabilité fournisseurs
+  executives: Dirigeants et leurs assistants
+  hr: RH et paie
+  it: Informatique et support
+  crm-users: Personnes ayant accès au CRM (Salesforce et autres)
+  customer-facing: Personnel en contact avec la clientèle
+
+verdicts:
+  safe: Bon réflexe
+  partly: Mieux, mais pas tout à fait
+  risky: C’est ce que voulait l’attaquant
+
+tour:
+  title: Le parcours de 10 minutes
+  intro: >-
+    Neuf situations qui ressemblent à du travail ordinaire. Pour chacune, vous
+    voyez ce qui arrive sur votre écran, vous choisissez ce que vous feriez,
+    puis vous découvrez la suite et une façon sûre de terminer la tâche. Il n’y
+    a pas de score et rien n’est enregistré.
+  how_to: >-
+    Utilisez les boutons Précédent et Suivant, ou les touches Tab et Entrée du
+    clavier. Chaque étape comporte un court clip muet sous-titré, avec sa
+    version texte.
+  recap_title: À retenir
+  recap_intro: >-
+    Des canaux différents, toujours les mêmes quelques demandes. Quand l’une
+    d’elles arrive sans que vous l’attendiez, faites une pause et passez par un
+    moyen que vous connaissez déjà.
+  finish: >-
+    C’est terminé. Gardez la fiche mémo à portée de main, et parlez à un
+    collègue de la demande qu’il a le plus de chances de recevoir ce mois-ci.
+
+report:
+  title: Comment signaler
+  lead: >-
+    Signalez tout ce qui vous a semblé bizarre, même si vous n’y avez pas donné
+    suite. Un signalement qui se révèle sans gravité coûte quelques minutes. Un
+    signalement manqué peut coûter beaucoup plus cher.
+  where: "À qui signaler : {{report}}."
+  acted_title: Déjà cliqué, approuvé, installé ou payé ?
+  acted_lead: >-
+    Signalez-le tout de suite et dites-le clairement. La rapidité compte bien
+    plus que la recherche d’un coupable : c’est dans la première heure qu’on
+    peut encore couper l’accès, et parfois encore bloquer l’argent.
+  acted_urgent: "Tout de suite : {{report_urgent}}."
+  share_title: Indiquez
+  share:
+    - Ce que vous avez fait, avec vos propres mots (ouvert, connecté, saisi un code, approuvé une application, autorisé le contrôle à distance, exécuté une commande ou un fichier, payé ou modifié des coordonnées bancaires).
+    - Quand c’est arrivé, aussi précisément que possible.
+    - Quel appareil et quels comptes sont concernés.
+    - Qui vous a contacté et comment (adresse, numéro de téléphone, nom dans Teams, lien vers le profil).
+    - "Pour les paiements : le montant, la date et le compte sur lequel l’argent est parti."
+  keep_title: Conservez
+  keep:
+    - Gardez le message, la conversation ou le journal d’appels. Ne le supprimez pas et ne le transférez pas à des collègues.
+    - Laissez votre ordinateur allumé, et suivez les instructions de l’informatique concernant sa déconnexion.
+    - Si de l’argent est parti, prévenez immédiatement le service financier et la banque. Plus tôt la banque reçoit une demande de rappel du paiement, plus les chances sont grandes.
+  not_sure: Un doute ? Signalez-le quand même, et posez la question.
+
+handout:
+  title: On dirait du travail
+  subtitle: Six demandes courantes à vérifier
+  intro: >-
+    Le phishing actuel ressemble rarement à du phishing. Il ressemble à un
+    fichier, une réunion, un test, une facture. Si l’une de ces demandes vous
+    surprend, arrêtez-vous et passez par un moyen que vous connaissez déjà.
+  seasonal_tip: >-
+    **Des colis en attente ?** Un SMS qui réclame de petits frais, ou un QR
+    code sur un avis ou un autocollant : ouvrez plutôt vous-même la page de
+    commande ou l’appli du transporteur.
+  more: "Guide complet, parcours de 10 min : {{tour_url}}"
+  footer: >-
+    Les exemples sont des reconstitutions d’après des rapports publiés. Les
+    sources figurent dans le guide.
+
+about:
+  title: À propos de ce guide
